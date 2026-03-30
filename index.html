@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Calendario de Turnos</title>
+
+<div class="panel">
+<b>Editar Turnos</b><br>
+<button onclick="editarTurno(1)">Turno 1</button>
+<button onclick="editarTurno(2)">Turno 2</button>
+<button onclick="editarTurno(3)">Turno 3</button>
+<button onclick="editarTurno(4)">Turno 4</button>
+<button onclick="editarTurno(5)">Turno 5</button>
+<button onclick="editarTurno(6)">Turno 6</button>
+<button onclick="editarTurno(7)">Turno 7</button>
+<button onclick="editarTurno(8)">Turno 8</button>
+</div>
+
+<link rel="stylesheet" href="styles.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+<h2>Calendario de Turnos</h2>
+
+<div class="panel">
+Mes
+<input type="month" id="mes">
+
+<button onclick="generar()">Generar mes</button>
+<button onclick="exportarPDF()">Exportar PDF</button>
+</div>
+
+<div class="panel">
+<b>Asignación semanal de médicos</b>
+<table class="tablaSemanas" id="tablaSemanas"></table>
+</div>
+
+<div class="panel">
+<b>Personas</b>
+
+<div class="personas">
+<input id="persona1" placeholder="Persona 1">
+<input id="persona2" placeholder="Persona 2">
+<input id="persona3" placeholder="Persona 3">
+<input id="persona4" placeholder="Persona 4">
+<input id="persona5" placeholder="Persona 5">
+<input id="persona6" placeholder="Persona 6">
+<input id="persona7" placeholder="Persona 7">
+<input id="persona8" placeholder="Persona 8">
+</div>
+
+</div>
+
+<div class="panel">
+<div id="calendario" class="calendario"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
